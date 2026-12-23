@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lumina — Privacy Policy / Política de Privacidade</title>
+  <style>
+    :root { color-scheme: dark light; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+      line-height: 1.65;
+      background: #12141a;
+      color: #f3ede2;
+    }
+    header {
+      border-left: 4px solid #e2a84a;
+      padding-left: 16px;
+      margin-bottom: 32px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.9rem; }
+    h2 { color: #e2a84a; margin-top: 28px; font-size: 1.2rem; }
+    .meta { color: #b7b0a4; font-size: 0.92rem; }
+    .card {
+      background: #1a1e27;
+      border: 1px solid rgba(232, 212, 176, 0.2);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin: 20px 0;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    hr { border: 0; border-top: 1px solid rgba(232, 212, 176, 0.2); margin: 40px 0; }
+    a { color: #e2a84a; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Lumina — Privacy Policy</h1>
+    <div class="meta">Package: <code>com.cromagnon.lumina</code> · Developer: Cromagnon Labs · Last updated: December 23, 2026</div>
+  </header>
+
+  <div class="card">
+    <strong>Plain-language summary:</strong> Lumina translates text on your screen <strong>100% on your device</strong>. Lumina does not collect, sell, share, or upload your screen contents, typed text, or screenshots to any server.
+  </div>
+
+  <h2>1. Data We Process (On-Device Only)</h2>
+  <ul>
+    <li><strong>Accessibility Service (on-screen text):</strong> When you explicitly enable Lumina in Android Accessibility settings, Lumina reads visible text from the active app to detect its language and render translated overlays in place. Password fields, PIN/OTP/CVV fields, and apps you exclude are automatically skipped.</li>
+    <li><strong>Image &amp; Video Text (Optional On-Device OCR):</strong> When "Read text in images" is enabled on Android 11+, Lumina captures a temporary in-memory display frame solely to run Google ML Kit on-device text recognition. Captures are processed locally and immediately recycled in memory; they are never saved to storage or transmitted.</li>
+    <li><strong>Input Translation Assist:</strong> When you tap the floating Lumina button while editing a message, Lumina translates your draft locally on-device and replaces it in the active input field at your request.</li>
+  </ul>
+
+  <h2>2. Data Collection, Storage &amp; Network Access</h2>
+  <ul>
+    <li><strong>No Personal Data Collected:</strong> Lumina does not require an account, uses no analytics SDKs, uses no advertising SDKs, and sends zero screen text or user data to Cromagnon Labs or third parties.</li>
+    <li><strong>Local Settings Only:</strong> Your language preferences, excluded apps, and caption appearance settings are stored locally on your device using Android DataStore (with Android cloud backup disabled via <code>allowBackup="false"</code>).</li>
+    <li><strong>Offline Model Downloads:</strong> Internet permission is used solely by Google Play services / ML Kit to download offline language-identification and translation model files that you choose to install.</li>
+    <li><strong>Diagnostic Logs:</strong> Minimal local lifecycle logs (without any on-screen text) are kept only on your device for troubleshooting and can be cleared at any time in Lumina's Diagnostics screen.</li>
+  </ul>
+
+  <h2>3. Contact</h2>
+  <p>Questions or privacy requests: open a support ticket at <a href="https://github.com/cromagnonlabs/lumina-site/issues">github.com/cromagnonlabs/lumina-site/issues</a>.</p>
+
+  <hr />
+
+  <header>
+    <h1>Lumina — Política de Privacidade (PT)</h1>
+    <div class="meta">Pacote: <code>com.cromagnon.lumina</code> · Programador: Cromagnon Labs · Atualizado em 23 de dezembro de 2026</div>
+  </header>
+
+  <div class="card">
+    <strong>Resumo simples:</strong> O Lumina traduz o texto do ecrã <strong>100% no seu dispositivo</strong>. Não recolhe, vende, partilha nem envia o conteúdo do ecrã, texto digitado ou capturas de ecrã para qualquer servidor.
+  </div>
+
+  <h2>1. Dados Processados (Apenas no Dispositivo)</h2>
+  <ul>
+    <li><strong>Serviço de Acessibilidade:</strong> Quando ativa expressamente o Lumina nas definições de Acessibilidade do Android, a aplicação lê texto visível da app ativa para identificar o idioma e mostrar bolhas de tradução localmente. Campos de palavra-passe, PIN/OTP/CVV e apps excluídas são ignorados automaticamente.</li>
+    <li><strong>Texto em Imagens e Vídeo (OCR Opcional):</strong> Quando a opção "Ler texto em imagens" está ativa (Android 11+), o Lumina captura um fotograma temporário em memória apenas para reconhecimento de texto local via ML Kit, descartando-o imediatamente sem guardar nem enviar nada.</li>
+    <li><strong>Assistente de Escrita:</strong> Ao tocar no botão flutuante enquanto escreve, o Lumina traduz o seu rascunho localmente no dispositivo e substitui-o no campo ativo a seu pedido.</li>
+  </ul>
+
+  <h2>2. Recolha de Dados, Armazenamento e Rede</h2>
+  <ul>
+    <li><strong>Sem Recolha de Dados Pessoais:</strong> Não existe conta de utilizador, analítica, publicidade ou envio de texto para servidores externos.</li>
+    <li><strong>Apenas Definições Locais:</strong> Preferências de idioma, apps excluídas e estilo das bolhas ficam guardados apenas no telemóvel via DataStore (<code>allowBackup="false"</code>).</li>
+    <li><strong>Transferência de Modelos Offline:</strong> A permissão de Internet serve exclusivamente para transferir modelos offline de tradução e identificação de idioma do ML Kit / Google Play Services.</li>
+  </ul>
+
+  <h2>3. Contacto</h2>
+  <p>Dúvidas ou pedidos de privacidade: <a href="https://github.com/cromagnonlabs/lumina-site/issues">github.com/cromagnonlabs/lumina-site/issues</a>.</p>
+</body>
+</html>
